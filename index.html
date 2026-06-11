@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Firefighter Incident Tracker</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="container">
+            <h1>Firefigher Incident Tracker</h1>
+            <p>Track emergeny incidents, locations, response status.</p>
+
+            <section class="container">
+                <select id="incidentType">
+                    <option value="" disabled selected>Select Incident Type</option>
+                    <option value="Structure Fire">Structure Fire</option>
+                    <option value="Vehicle Fire">Vehicle Fire</option>
+                    <option value="Medical Emergency">Medical Emergency</option>
+                    <option value="Rescue">Rescue</option>
+                    <option value="Hazmat">Hazmat</option>
+                    <option value="Vehicle Accident">Vehicle Accident</option>
+                    <option value="Structural Collapse">Structural Collapse</option>
+                    <option value="Wildfire">Wildfire</option>
+                    <option value="Other">Other</option>
+                </select>
+                <input type="text" id="incidentLocation" placeholder="Location">
+
+                <button id="addIncident">Add Incident</button>
+            </section>
+
+            <h2>Total Incidents: <span id="incidentCount">0</span></h2>
+
+            <input type="text" id="searchIncident" placeholder="Search incidents...">
+
+            <section id="incidentList" class="incident-list"></section>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>

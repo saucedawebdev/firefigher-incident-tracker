@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111827;
+    color: white;
+}
+
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #f97316;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #f97316;
+}
+
+button {
+    background-color: #ea580c;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b91c1c;
+}
+
+button:disabled {
+    background-color: #4b5563;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+button:disabled:hover {
+    background-color: #4b5563;
+}
+
+#incidentList {
+    margin-top: 20px;
+}
+
+.incident-card {
+    background-color: #1f2937;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.incident-card.active {
+    border-color: #f97316;
+}
+
+.incident-card.resolved {
+    border-color: #22c55e;
+}
+
+.status-text.active {
+    color: #ff6b00;
+}
+
+.status-text.resolved {
+    color: #2ecc71;
+}
+
+.incident-card h3 {
+    color: #f97316;
+    margin-bottom: 10px;
+}
+
+.incident-card p {
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+.timestamp-text {
+    font-size: 0.9rem;
+    color: #9ca3af;
+}
